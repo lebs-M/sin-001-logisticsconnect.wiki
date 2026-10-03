@@ -2,9 +2,11 @@
 ---------------------
 Purpose    Engineering documentation for the LogisticsConnect services. This page
            describes what the system does, how it is structured, and why each
-           design choice was made. For work tracking see ISSUES.txt.
+           design choice was made. For work tracking see Projects - LogisticsConnect Taskboard
+
 Audience   Anyone picking up the project cold, plus reviewers assessing the
            design decisions.
+
 Scope      All four stages, in build order.
 
 HOW TO READ THIS PAGE
